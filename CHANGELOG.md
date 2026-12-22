@@ -1,7 +1,0 @@
-- update change long (8320589)
-- Added all and move to export folder (1dfadf3)
-- update the export file (35bbc81)
-- Added to export folder (e390947)
-- update_export (d45ea16)
-- Added info (d8584fb)
-- Initial commit (596b67b)
