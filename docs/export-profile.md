@@ -7,7 +7,7 @@
 | Colour / level | sRGB (embedded profile) | Target -14 LUFS integrated; true peak at or below -1 dBTP |
 | Compression | Lossless | Q6 |
 | File name | asset_vNN_status_export.png | asset_vNN_status_export.ogg |
-| Destination | `exports/` | `exports/` |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
 | Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
 
 | Setting | Audio |
@@ -23,62 +23,62 @@
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size | 512 px
+| Size | 512 px |
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | boba-slime_v01_approved_export.png |
-| Destination | `exports/` | `exports/` |
-| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
+| Tool and version | Microsoft Paint and Version 1 |
 
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size | 512 px
+| Size | 512 px |
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | chili-sprite_v01_approved_export.png |
-| Destination | `exports/` | `exports/` |
-| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
+| Tool and version | Microsoft Paint and Version 1 |
 
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size | 512 px
+| Size | 512 px |
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | dumpling-ghost_v01_approved_export.png|
-| Destination | `exports/` | `exports/` |
-| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
+| Tool and version | Microsoft Paint and Version 1 |
 
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size | 512 px
+| Size | 512 px |
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | mango-bat_v01_approved_export.png|
-| Destination | `exports/` | `exports/` |
-| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
+| Tool and version | Microsoft Paint and Version 1 |
 
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size | 512 px
+| Size | 512 px |
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | noodle-imp_v01_approved_export.png|
-| Destination | `exports/` | `exports/` |
-| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
+| Tool and version | Microsoft Paint and Version 1 |
 
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size | 512 px
+| Size | 512 px |
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | tofu-golem_v01_approved_export.png|
-| Destination | `exports/` | `exports/` |
-| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+| Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
+| Tool and version | Microsoft Paint and Version 1 |
 
 | Setting | Audio |
 |---|---|
