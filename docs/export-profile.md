@@ -25,7 +25,7 @@
 | Format | OGG Vorbis |
 | Size / sample rate | 44100hz |
 | Colour / level | sRGB |
-| Compression | lossless | Q6 |
+| Compression | lossless |
 | File name | boba-slime_v01_approved_export.png |
 | Destination | `exports/` | `exports/` |
 | Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
