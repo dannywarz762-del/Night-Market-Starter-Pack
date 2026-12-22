@@ -1,11 +1,22 @@
 file,version,status,owner,notes
-boba-slime_v01_approved.png,v01,approved,,
-dumpling-ghost_v01_approved.png,v01,approved,,
-noodle-imp_v01_approved.png,v01,approved,,
-mango-bat_v01_approved.png,v01,approved,,
-chili-sprite_v01_approved.png,v01,approved,,
-tofu-golem_v01_approved.png,v01,approved,,
-order-bell_v01_approved.wav,v01,approved,,
-coin-clink_v01_approved.wav,v01,approved,,
-bubble-pop_v01_approved.wav,v01,approved,,
-market-theme_v01_approved.wav,v01,approved,,
+boba-slime_v01_approved.png,v01,approved,,notes
+dumpling-ghost_v01_approved.png,v01,approved,,512x512 PNG-24 RGB sRGB; source: source/boba-slime_v01_source.png
+noodle-imp_v01_approved.png,v01,approved,,Original supplied 1024x1024 RGBA PNG
+mango-bat_v01_approved.png,v01,approved,,512x512 PNG-24 RGB sRGB; source: source/chili-sprite_v01_source.png
+chili-sprite_v01_approved.png,v01,approved,,Original supplied 1024x1024 RGBA PNG
+tofu-golem_v01_approved.png,v01,approved,,512x512 PNG-24 RGB sRGB; source: source/dumpling-ghost_v01_source.png
+order-bell_v01_approved.wav,v01,approved,,Original supplied 1024x1024 RGBA PNG
+coin-clink_v01_approved.wav,v01,approved,,512x512 PNG-24 RGB sRGB; source: source/mango-bat_v01_source.png
+bubble-pop_v01_approved.wav,v01,approved,,Original supplied 1024x1024 RGBA PNG
+market-theme_v01_approved.wav,v01,approved,,512x512 PNG-24 RGB sRGB; source: source/noodle-imp_v01_source.png
+noodle-imp_v01_source.png,v01,source,,Original supplied 1024x1024 RGBA PNG
+tofu-golem_v01_approved_export.png,v01,approved,,512x512 PNG-24 RGB sRGB; source: source/tofu-golem_v01_source.png
+tofu-golem_v01_source.png,v01,source,,Original supplied 1024x1024 RGBA PNG
+bubble-pop_v01_approved_export.ogg,v01,approved,,44.1 kHz mono OGG Vorbis Q6; loudness-normalized
+bubble-pop_v01_source.wav,v01,source,,Original supplied 48 kHz mono WAV
+coin-clink_v01_approved_export.ogg,v01,approved,,44.1 kHz mono OGG Vorbis Q6; loudness-normalized
+coin-clink_v01_source.wav,v01,source,,Original supplied 48 kHz mono WAV
+market-theme_v01_approved_export.ogg,v01,approved,,44.1 kHz mono OGG Vorbis Q6; loudness-normalized
+market-theme_v01_source.wav,v01,source,,Original supplied 48 kHz mono WAV
+order-bell_v01_approved_export.ogg,v01,approved,,44.1 kHz mono OGG Vorbis Q6; loudness-normalized
+order-bell_v01_source.wav,v01,source,,Original supplied 48 kHz mono WAV
