@@ -23,9 +23,59 @@
 | Setting | Sprites |
 |---|---|
 | Format | OGG Vorbis |
-| Size / sample rate | 44100hz |
+| Size | 512 px
 | Colour / level | sRGB |
 | Compression | lossless |
 | File name | boba-slime_v01_approved_export.png |
+| Destination | `exports/` | `exports/` |
+| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+
+| Setting | Sprites |
+|---|---|
+| Format | OGG Vorbis |
+| Size | 512 px
+| Colour / level | sRGB |
+| Compression | lossless |
+| File name | chili-sprite_v01_approved_export.png |
+| Destination | `exports/` | `exports/` |
+| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+
+| Setting | Sprites |
+|---|---|
+| Format | OGG Vorbis |
+| Size | 512 px
+| Colour / level | sRGB |
+| Compression | lossless |
+| File name | dumpling-ghost_v01_approved_export.png|
+| Destination | `exports/` | `exports/` |
+| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+
+| Setting | Sprites |
+|---|---|
+| Format | OGG Vorbis |
+| Size | 512 px
+| Colour / level | sRGB |
+| Compression | lossless |
+| File name | mango-bat_v01_approved_export.png|
+| Destination | `exports/` | `exports/` |
+| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+
+| Setting | Sprites |
+|---|---|
+| Format | OGG Vorbis |
+| Size | 512 px
+| Colour / level | sRGB |
+| Compression | lossless |
+| File name | noodle-imp_v01_approved_export.png|
+| Destination | `exports/` | `exports/` |
+| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
+
+| Setting | Sprites |
+|---|---|
+| Format | OGG Vorbis |
+| Size | 512 px
+| Colour / level | sRGB |
+| Compression | lossless |
+| File name | tofu-golem_v01_approved_export.png|
 | Destination | `exports/` | `exports/` |
 | Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
