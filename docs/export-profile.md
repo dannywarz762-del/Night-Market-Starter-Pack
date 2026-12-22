@@ -16,8 +16,16 @@
 | Size / sample rate |  |
 | Colour / level | -23LUFS |
 | Compression |  Q6 |
-| File name | asset_vNN_status_export.png | asset_vNN_status_export.ogg |
+| File name |  c:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports\bubble-pop_v01_approved_export.ogg |
 | Destination | `exports/` | `exports/` |
 | Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
 
-
+| Setting | Audio |
+|---|---|
+| Format | OGG Vorbis |
+| Size / sample rate | 44100hz |
+| Colour / level | -23LUFS |
+| Compression |  Q6 |
+| File name | c:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports\coin-clink_v01_approved_export.ogg |
+| Destination | `exports/` | `exports/` |
+| Tool and version | Pillow 11.3.0; LittleCMS sRGB profile | FFmpeg 7.1.5; libvorbis |
