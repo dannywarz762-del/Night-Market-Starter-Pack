@@ -1,7 +1,37 @@
-- update change long (2026-12-22) (8320589)
-- Added all and move to export folder (2026-12-22) (1dfadf3)
-- update the export file (2026-12-22) (35bbc81)
-- Added to export folder (2026-12-22) (e390947)
-- update_export (2026-12-22) (d45ea16)
-- Added info (2026-12-22) (d8584fb)
-- Initial commit (2026-12-22) (596b67b)
+# Changelog 
+ 
+- Update export-profile.md (2026-12-22) [30ec593]
+- Update README.md (2026-12-22) [dd2ca2e]
+- Update export-profile.md (2026-12-22) [cd35614]
+- change sth (2026-12-22) [d85ae17]
+- Update export-profile.md (2026-12-22) [f647411]
+- Update README.md (2026-12-22) [976101c]
+- Add team members to README (2026-12-22) [8adad97]
+- update export audio (2026-12-22) [ebaa780]
+- update export-profile.md (2026-12-22) [ba7417e]
+- update compression export-profile.md (2026-12-22) [e44a5d0]
+- update to color export-profile.md (2026-12-22) [452e292]
+- update profile.md (2026-12-22) [8369bef]
+- added-some-export-info (2026-12-22) [9bd33de]
+- update export-profile.md (2026-12-22) [a7650cd]
+- update export (2026-12-22) [46058d7]
+- and and remove stuff in export.md (2026-12-22) [6a95434]
+- chanage (2026-12-22) [94b0be2]
+- ogg stuff (2026-12-22) [bce2d7c]
+- Added owner name (2026-12-22) [eed8709]
+- added and edit the manifest (2026-12-22) [860bb1a]
+- added qaresultsum.md (2026-12-22) [197f5c8]
+- update exportprofile.md (2026-12-22) [6c363e3]
+- keep the source (2026-12-22) [fb5b00c]
+- Delete the put_export_here (2026-12-22) [98b033a]
+- update changelog (2026-12-22) [6ba88d0]
+- Revert "update changelog" (2026-12-22) [b1bdd9e]
+- update changelog (2026-12-22) [3f8b49b]
+- update changelog (2026-12-22) [a404104]
+- update change long (2026-12-22) [8320589]
+- Added all and move to export folder (2026-12-22) [1dfadf3]
+- update the export file (2026-12-22) [35bbc81]
+- Added to export folder (2026-12-22) [e390947]
+- update_export (2026-12-22) [d45ea16]
+- Added info (2026-12-22) [d8584fb]
+- Initial commit (2026-12-22) [596b67b]
