@@ -13,9 +13,9 @@
 | Setting | Audio |
 |---|---|
 | Format | OGG Vorbis |
-| Size / sample rate | 44100hz |
+| Size / sample rate | 44100Hz |
 | Colour / level | -23LUFS |
-| Compression |  lossless | Q6 |
+| Compression | Q6 |
 | File name | bubble-pop_v01_approved_export.ogg |
 | Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
 | Tool and version | Audacity & V01 |
@@ -83,9 +83,9 @@
 | Setting | Audio |
 |---|---|
 | Format | OGG Vorbis |
-| Size / sample rate | 44100hz |
+| Size / sample rate | 44100Hz |
 | Colour / level | -23LUFS |
-| Compression |  lossless | Q6 |
+| Compression | Q6 |
 | File name | coin-clink_v01_approved_export.ogg |
 | Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
 | Tool and version | Audacity & V01 |
@@ -93,9 +93,9 @@
 | Setting | Audio |
 |---|---|
 | Format | OGG Vorbis |
-| Size / sample rate | 44100hz |
+| Size / sample rate | 44100Hz |
 | Colour / level | -23LUFS |
-| Compression |  lossless | Q6 |
+| Compression | Q6 |
 | File name | market-theme_v01_approved_export.ogg |
 | Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
 | Tool and version | Audacity & V01 |
@@ -103,9 +103,9 @@
 | Setting | Audio |
 |---|---|
 | Format | OGG Vorbis |
-| Size / sample rate | 44100hz |
+| Size / sample rate | 44100Hz |
 | Colour / level | -23LUFS |
-| Compression |  lossless | Q6 |
+| Compression | Q6 |
 | File name | order-bell_v01_approved_export.ogg |
 | Destination | C:\Users\ASUS\Downloads\Night_Market_Starter_Pack (2)\Night Market Starter Pack\exports |
 | Tool and version | Audacity & V01 |
