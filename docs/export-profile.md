@@ -24,7 +24,7 @@
 |---|---|
 | Format | OGG Vorbis |
 | Size / sample rate | 44100hz |
-| Colour / level | -23LUFS |
+| Colour / level | sRGB |
 | Compression | lossless | Q6 |
 | File name | boba-slime_v01_approved_export.png |
 | Destination | `exports/` | `exports/` |
